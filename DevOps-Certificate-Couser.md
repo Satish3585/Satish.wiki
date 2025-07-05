@@ -341,7 +341,8 @@ docker service ls
 
 Step 1:conect cmd and swarm (using docker)
 
-"C:\Users\admin\Desktop\Satish\1.png"
 
 
+
+![1](https://github.com/user-attachments/assets/abe78e2d-e235-4f68-9e3c-ea07f935dc63)
 
