@@ -1,0 +1,187 @@
+# Day 3
+
+SSH commands on cmd
+
+ssh --> to check the ssh present in computer
+ssh-key1 --> Name of the ssh file
+leave the Password
+ssh -i sshkey1 ip172-18-0-26-d1ibu8a91nsg009ivgq0@direct.labs.play-with-docker.com --> to take the docker in command front
+ 
+_**Git and GitHub**_
+
+git --> version control system is a tool that helps to track changes in code.
+    --> Git is a version control system.
+
+GitHub --> website that allows develops to store and mange their code using git.
+
+inurl --> click
+insite
+
+**# pusing in GitHub using command front**
+C:\Users\admin>git
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Reset current HEAD to the specified state
+   switch     Switch branches
+   tag        Create, list, delete or verify a tag object signed with GPG
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+C:\Users\admin>git -v
+git version 2.48.1.windows.1
+
+C:\Users\admin>mkdir Satish
+
+C:\Users\admin>cd Satish
+
+C:\Users\admin\Satish>notepad index.htlm app.css
+
+C:\Users\admin\Satish>copy > index.html
+
+C:\Users\admin\Satish>copy > app.css
+
+C:\Users\admin\Satish>git init
+Initialized empty Git repository in C:/Users/admin/Satish/.git/
+
+C:\Users\admin\Satish>git add .
+
+C:\Users\admin\Satish>git commit -m 'Hi'
+[master (root-commit) 6ec0b8f] 'Hi'
+ 2 files changed, 2 insertions(+)
+ create mode 100644 app.css
+ create mode 100644 index.html
+
+C:\Users\admin\Satish>git config --global user.name Satish-10
+
+C:\Users\admin\Satish>git config --global user.email 'satish3585yadav@gmail.com'
+
+C:\Users\admin\Satish>del index.html
+
+C:\Users\admin\Satish>dir
+ Volume in drive C is Windows
+ Volume Serial Number is F0EF-B0F7
+
+ Directory of C:\Users\admin\Satish
+
+02-07-2025  14:28    <DIR>          .
+02-07-2025  14:27    <DIR>          ..
+02-07-2025  14:26                41 app.css
+               1 File(s)             41 bytes
+               2 Dir(s)  879,467,671,552 bytes free
+
+C:\Users\admin\Satish>copy
+The syntax of the command is incorrect.
+
+C:\Users\admin\Satish>copy > 1 index.html
+
+C:\Users\admin\Satish>copy > index.html
+
+C:\Users\admin\Satish>dir
+ Volume in drive C is Windows
+ Volume Serial Number is F0EF-B0F7
+
+ Directory of C:\Users\admin\Satish
+
+02-07-2025  14:28    <DIR>          .
+02-07-2025  14:27    <DIR>          ..
+02-07-2025  14:28                44 1
+02-07-2025  14:26                41 app.css
+02-07-2025  14:28                41 index.html
+               3 File(s)            126 bytes
+               2 Dir(s)  879,467,667,456 bytes free
+
+C:\Users\admin\Satish>git commit -m 'delete'
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        1
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\admin\Satish>git add .
+
+C:\Users\admin\Satish>git commit -m 'delete'
+[master 110baca] 'delete'
+ 1 file changed, 1 insertion(+)
+ create mode 100644 1
+
+C:\Users\admin\Satish>git log
+commit 110bacad8c63dc24f05f760ef6237c60c37315aa (HEAD -> master)
+Author: Satish-10 <satish3585yadav@gmail.com>
+Date:   Wed Jul 2 14:29:41 2025 +0530
+
+    'delete'
+
+commit 6ec0b8f71da97d6338c1351782a1dafce67454a5
+Author: Satish-10 <satish3585yadav@gmail.com>
+Date:   Wed Jul 2 14:26:53 2025 +0530
+
+    'Hi'
+
+C:\Users\admin\Satish>git remote add origin https://github.com/Satish3585/Satish.git
+
+C:\Users\admin\Satish>git branch
+* master
+
+C:\Users\admin\Satish>git branch -M master
+
+C:\Users\admin\Satish>git push -u origin master
+remote: Permission to Satish3585/Satish.git denied to Swagatpawar.
+fatal: unable to access 'https://github.com/Satish3585/Satish.git/': The requested URL returned error: 403
+
+play with Docker swan (Connecting one node to another using command fromt and IP address to link the another notes)
+1) docker container run -d --name nginx-1 -p 80:80 nginx
+2) docker container ls
+3) docker swarm init --advertise-addr=192.168.0.23
+4) Copy the Swan command prompted!
+5) Copy paste the swan command new instances
+ to copy the swan command take in cmd and link with command with ssh .
+ssh-keygen
+sshkey1 --> name of the file in ssh
+like the password
+copy the IP address
+
+docker container run -d --name nginx-1 -p 80:80 nginx
+docker container ls
+docker swarm init --advertise-addr=192.168.0.23 (last two number enter owner IP number)
+
+6) docker node ls 
