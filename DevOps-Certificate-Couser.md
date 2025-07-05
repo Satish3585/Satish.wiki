@@ -345,4 +345,5 @@ Step 1:conect cmd and swarm (using docker)
 
 
 ![1](https://github.com/user-attachments/assets/abe78e2d-e235-4f68-9e3c-ea07f935dc63)
+![2](https://github.com/user-attachments/assets/ae350ae8-d29a-4170-ae01-feb005c932e5)
 
