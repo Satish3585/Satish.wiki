@@ -338,3 +338,7 @@ docker service create --name redis --network vote redis
 docker service ls
 
 # Day 6
+![1](https://github.com/user-attachments/assets/abc7b1ff-f693-4abe-b492-d07ee83307b1)
+
+
+
