@@ -338,7 +338,10 @@ docker service create --name redis --network vote redis
 docker service ls
 
 # Day 6
-![1](https://github.com/user-attachments/assets/abc7b1ff-f693-4abe-b492-d07ee83307b1)
+
+Step 1:conect cmd and swarm (using docker)
+
+"C:\Users\admin\Desktop\Satish\1.png"
 
 
 
