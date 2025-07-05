@@ -343,8 +343,7 @@ Step 1:conect cmd and swarm (using docker)
 
 
 
-
-![1](https://github.com/user-attachments/assets/abe78e2d-e235-4f68-9e3c-ea
+![1](https://github.com/user-attachments/assets/ab03e991-8276-44e8-8b98-5744652f54c3)
 ![2](https://github.com/user-attachments/assets/ae350ae8-d29a-4170-ae01-feb005c932e5)
 ![3](https://github.com/user-attachments/assets/3084d1ce-9d9f-4f29-aca6-71b93f25cb46)
 ![4](https://github.com/user-attachments/assets/8fe16d81-c64e-47da-8e35-31048d9a83ce)
