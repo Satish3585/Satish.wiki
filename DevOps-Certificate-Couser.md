@@ -568,3 +568,9 @@ EC2 (Elastic Compute Cloud): A virtual server in AWS used to run applications.
 Firewall Rules: Security rules that control inbound/outbound traffic to instances.
 Ports: Communication endpoints (e.g., port 80 for HTTP, 443 for HTTPS, 22 for SSH)
 that must be open for specific services to work.
+
+# Day 8
+
+Installation on Portswigger using link :- https://portswigger.net/burp/communitydownload 
+
+![7](https://github.com/user-attachments/assets/f6251fec-d001-4757-a6fd-7d265fcfbc78)
